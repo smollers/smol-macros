@@ -5,6 +5,8 @@ DM for macro making or fixing service, i take from a few mins to a day depending
 [OUTSKIRTS](https://img.shields.io/github/downloads/smollers/smol-macros/releases/download/v3.1/smolskirts.v3.1.Release.luvmacro) (NO BLOOD AWAKENED)
 FIXED!!!!
 
+Female raid (UNDER TESTING)
+Attack Raid (UNDER TESTING)
 
 
 
